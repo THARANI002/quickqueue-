@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="QuickQueue is a smart digital token system with smart ETA, silent alerts, QR validation and a waiting-time quiz.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="QuickQueue">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/favicon.svg">
+  <title>QuickQueue</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css?v=12">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#ticket" aria-label="QuickQueue home">
+        <img src="assets/favicon.svg" alt="" width="26" height="26">
+        <span>QuickQueue</span>
+      </a>
+      <nav class="seg-nav" id="seg-nav" aria-label="Sections"></nav>
+      <div class="live-pill" id="live-pill" aria-live="polite"></div>
+    </div>
+  </header>
+
+  <main class="page" id="app" tabindex="-1"></main>
+
+  <nav class="tabbar" id="tabbar" aria-label="Sections"></nav>
+
+  <div id="toasts" class="toasts" aria-live="assertive"></div>
+  <div id="sheet-root" class="sheet-root"></div>
+
+  <noscript><p style="padding:24px;text-align:center">QuickQueue needs JavaScript to run.</p></noscript>
+
+  <script src="js/vendor/qrcode.js"></script>
+  <script src="js/app.js?v=5"></script>
+</body>
+</html>
